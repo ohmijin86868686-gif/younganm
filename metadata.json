@@ -1,0 +1,8 @@
+{
+  "name": "Remix: 영남로직스",
+  "description": "로고 디자인 및 홈페이지 제작 전문 에이전시 영남로직스의 프리미엄 웹사이트 및 실시간 관리자 CMS 시스템",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
